@@ -39,7 +39,7 @@ Junior Developer, brings to us new experiences and ideas. Anton will be working 
 <br/>
 
 ***
-<img src="https://github.com/the-c-team/igotacinit380/blob/master/Wiki/Picture/IMG_0023.PNG" align="left" alt="Jordan Moore" width="160" height="200">
+<img src="https://github.com/the-c-team/igotacinit380/blob/master/Wiki/Picture/Professional.png" align="left" alt="Jordan Moore" width="160" height="200">
 <br/>
 
 **Bill Vang**
