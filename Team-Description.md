@@ -5,9 +5,8 @@
 <br/>
 _Project Manager_
 <br/>
+<br/>
 Jordan has years of experience managing projects in order to ensure the project goes smoothly and all questions are answered in a timely fashion. Jordan will work hard to ensure that your project stays within budget and time constraints. 
-<br/>
-<br/>
 <br/>
 <br/>
 <br/>
@@ -20,9 +19,8 @@ Jordan has years of experience managing projects in order to ensure the project 
 <br/>
 _Senior Developer_
 <br/>
+<br/>
 Kyle has years of experience in database design & implementation, front end development, and backend scripting. 
-<br/>
-<br/>
 <br/>
 <br/>
 <br/>
@@ -36,8 +34,8 @@ Kyle has years of experience in database design & implementation, front end deve
 <br/>
 _Junior Developer_
 <br/>
-Anton brings to us new experiences and ideas. Anton will be working alongside Kyle to bring the project to life! 
 <br/>
+Anton brings to us new experiences and ideas. Anton will be working alongside Kyle to bring the project to life! 
 <br/>
 <br/>
 <br/>
@@ -52,9 +50,8 @@ Anton brings to us new experiences and ideas. Anton will be working alongside Ky
 <br/>
 _Documentation Specialist_
 <br/>
+<br/>
 Bill brings years of documenting systems throughout his various roles and will be providing the best documentation possible for your system. 
-<br/>
-<br/>
 <br/>
 <br/>
 <br/>
@@ -67,5 +64,6 @@ Bill brings years of documenting systems throughout his various roles and will b
 **Kue Khang**
 <br/>
 _Data Entry specialist_
+<br/>
 <br/>
 Kue brings years of data entry to the table and has "Wack" typing skills. This will allow us to turn your project around as fast as possible. 
