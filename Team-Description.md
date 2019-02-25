@@ -3,7 +3,9 @@
 
 **Jordan Moore**
 <br/>
-Project Manager, has years of experience managing projects in order to ensure the project goes smoothly and all questions are answered in a timely fashion. Jordan will work hard to ensure that your project stays within budget and time constraints. 
+_Project Manager_
+<br/>
+Jordan has years of experience managing projects in order to ensure the project goes smoothly and all questions are answered in a timely fashion. Jordan will work hard to ensure that your project stays within budget and time constraints. 
 <br/>
 <br/>
 <br/>
@@ -16,7 +18,9 @@ Project Manager, has years of experience managing projects in order to ensure th
 
 **Kyle Randall**
 <br/>
-Senior Developer, has years of experience in database design & implementation, front end development, and backend scripting. 
+_Senior Developer_
+<br/>
+Kyle has years of experience in database design & implementation, front end development, and backend scripting. 
 <br/>
 <br/>
 <br/>
@@ -30,7 +34,9 @@ Senior Developer, has years of experience in database design & implementation, f
 
 **Anton Fuchs**
 <br/>
-Junior Developer, brings to us new experiences and ideas. Anton will be working alongside Kyle to bring the project to life! 
+_Junior Developer_
+<br/>
+Anton brings to us new experiences and ideas. Anton will be working alongside Kyle to bring the project to life! 
 <br/>
 <br/>
 <br/>
@@ -44,7 +50,9 @@ Junior Developer, brings to us new experiences and ideas. Anton will be working 
 
 **Bill Vang**
 <br/>
-Documentation Specialist, brings years of documenting systems throughout his various roles and will be providing the best documentation possible for your system. 
+_Documentation Specialist_
+<br/>
+Bill brings years of documenting systems throughout his various roles and will be providing the best documentation possible for your system. 
 <br/>
 <br/>
 <br/>
@@ -58,4 +66,6 @@ Documentation Specialist, brings years of documenting systems throughout his var
 
 **Kue Khang**
 <br/>
-Data Entry specialist, brings years of data entry to the table and has "Wack" typing skills. This will allow us to turn your project around as fast as possible. 
+_Data Entry specialist_
+<br/>
+Kue brings years of data entry to the table and has "Wack" typing skills. This will allow us to turn your project around as fast as possible. 
