@@ -1,6 +1,7 @@
 <img src="https://github.com/the-c-team/igotacinit380/blob/master/Wiki/Picture/IMG_0023.PNG" align="left" alt="Jordan Moore" width="160" height="200">
 <br/>
-Jordan Moore, our Project Manager, has years of experience managing projects in order to ensure the project goes smoothly and all questions are answered in a timely fashion. Jordan will work hard to ensure that your project stays within budget and time constraints. 
+**Jordan Moore**
+<br/>Project Manager, has years of experience managing projects in order to ensure the project goes smoothly and all questions are answered in a timely fashion. Jordan will work hard to ensure that your project stays within budget and time constraints. 
 <br/>
 <br/>
 <br/>
@@ -10,7 +11,9 @@ Jordan Moore, our Project Manager, has years of experience managing projects in 
 ***
 <img src="https://github.com/the-c-team/igotacinit380/blob/master/Wiki/Picture/IMG_0023.PNG" align="left" alt="Jordan Moore" width="160" height="200">
 <br/>
-Kyle Randall, our Senior Developer, has years of experience in database design & implementation, front end development, and backend scripting. 
+**Kyle Randall**
+<br/>
+our Senior Developer, has years of experience in database design & implementation, front end development, and backend scripting. 
 <br/>
 <br/>
 <br/>
