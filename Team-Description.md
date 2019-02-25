@@ -4,7 +4,7 @@
 <br/>
 _Project Manager_
 <br/>
-Résumé
+[Résumé](https://github.com/the-c-team/igotacinit380/blob/master/Wiki/Resume/Jordan%20Moore%20Resume.pdf)
 <br/>
 <br/>
 Jordan has years of experience managing projects in order to ensure the project goes smoothly and all questions are answered in a timely fashion. Jordan will work hard to ensure that your project stays within budget and time constraints. 
@@ -52,7 +52,7 @@ Anton brings to us new experiences and ideas. Anton will be working alongside Ky
 <br/>
 _Documentation Specialist_
 <br/>
-Résumé
+[Résumé](https://github.com/the-c-team/igotacinit380/blob/master/Wiki/Resume/Bill_Vang_Resume.pdf)
 <br/>
 <br/>
 Bill brings years of documenting systems throughout his various roles and will be providing the best documentation possible for your system. 
