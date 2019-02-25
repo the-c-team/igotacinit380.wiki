@@ -26,11 +26,18 @@ Kyle Randall, our Senior Developer, has years of experience in database design &
 Anton Fuchs, our Junior Developer, brings to us new experiences and ideas. Anton will be working alongside Kyle to bring the project to life!
 <br/>
 <br/>
-Bill Vang, 
+Bill Vang, our Documentation Specialist, brings years of documenting systems throughout his various roles and will be providing the best documentation possible for your system.
 <br/>
 <br/>
-Kue Khang, our Documentation & Data Entry specialist, brings years of documenting systems throughout his various roles and will be providing the best documentation possible for your system.
+Kue Khang, our Data Entry specialist, brings years of data entry to the table and has "Wack" typing skills. This will allow us to turn your project around as fast as possible.
 <br/>
 <br/>
-
+We are excited & looking forward to the prospect of completing this project alongside your company to ensure the best results for both us & your company! I look forward to speaking with you throughout the course of this project!
+<br/>
+<br/>
+All the Best,
+<br/>
+Jordan Moore
+<br/>
+Project Manager
 
