@@ -15,7 +15,7 @@ _To Whom It May Concern,_
 My name is Jordan Moore and I would like to take this opportunity to briefly introduce myself and my team for your Motor Vehicle Record system analysis & design. We are a group of hard-working individuals, each with unique capabilities that when combined bring together a great team. 
 <br/>
 <br/>
-Meet Our Team:
+**Meet Our Team:**
 <br/>
 Jordan Moore, our Project Manager, has years of experience managing projects in order to ensure the project goes smoothly and all questions are answered in a timely fashion. Jordan will work hard to ensure that your project stays within budget and time constraints.
 <br/>
@@ -35,7 +35,7 @@ Kue Khang, our Data Entry specialist, brings years of data entry to the table an
 We are excited & looking forward to the prospect of completing this project alongside your company to ensure the best results for both us & your company! I look forward to speaking with you throughout the course of this project!
 <br/>
 <br/>
-All the Best,
+_All the Best,_
 <br/>
 Jordan Moore
 <br/>
