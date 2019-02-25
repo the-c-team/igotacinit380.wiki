@@ -1,2 +1,2 @@
-[Title Page](https://github.com/the-c-team/igotacinit380/wiki/Title-Page)
-[Letter of Introduction](https://github.com/the-c-team/igotacinit380/wiki/Letter-of-Introduction)
+* [Title Page](https://github.com/the-c-team/igotacinit380/wiki/Title-Page)
+* [Letter of Introduction](https://github.com/the-c-team/igotacinit380/wiki/Letter-of-Introduction)
