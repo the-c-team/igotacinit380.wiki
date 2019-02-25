@@ -16,7 +16,7 @@ Project Manager, has years of experience managing projects in order to ensure th
 
 **Kyle Randall**
 <br/>
-our Senior Developer, has years of experience in database design & implementation, front end development, and backend scripting. 
+Senior Developer, has years of experience in database design & implementation, front end development, and backend scripting. 
 <br/>
 <br/>
 <br/>
@@ -30,7 +30,7 @@ our Senior Developer, has years of experience in database design & implementatio
 
 **Anton Fuchs**
 <br/>
-our Junior Developer, brings to us new experiences and ideas. Anton will be working alongside Kyle to bring the project to life! 
+Junior Developer, brings to us new experiences and ideas. Anton will be working alongside Kyle to bring the project to life! 
 <br/>
 <br/>
 <br/>
@@ -44,7 +44,7 @@ our Junior Developer, brings to us new experiences and ideas. Anton will be work
 
 **Bill Vang**
 <br/>
-our Documentation Specialist, brings years of documenting systems throughout his various roles and will be providing the best documentation possible for your system. 
+Documentation Specialist, brings years of documenting systems throughout his various roles and will be providing the best documentation possible for your system. 
 <br/>
 <br/>
 <br/>
@@ -58,4 +58,4 @@ our Documentation Specialist, brings years of documenting systems throughout his
 
 **Kue Khang**
 <br/>
-our Data Entry specialist, brings years of data entry to the table and has "Wack" typing skills. This will allow us to turn your project around as fast as possible. 
+Data Entry specialist, brings years of data entry to the table and has "Wack" typing skills. This will allow us to turn your project around as fast as possible. 
