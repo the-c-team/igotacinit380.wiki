@@ -11,7 +11,7 @@ Project Manager, has years of experience managing projects in order to ensure th
 <br/>
 
 ***
-<img src="https://github.com/the-c-team/igotacinit380/blob/master/Wiki/Picture/IMG_0023.PNG" align="left" alt="Jordan Moore" width="160" height="200">
+<img src="https://github.com/the-c-team/igotacinit380/blob/master/Wiki/Picture/IMG_0023.PNG" align="left" alt="Kyle Randall" width="160" height="200">
 <br/>
 
 **Kyle Randall**
@@ -25,7 +25,7 @@ Senior Developer, has years of experience in database design & implementation, f
 <br/>
 
 ***
-<img src="https://github.com/the-c-team/igotacinit380/blob/master/Wiki/Picture/IMG_0023.PNG" align="left" alt="Jordan Moore" width="160" height="200">
+<img src="https://github.com/the-c-team/igotacinit380/blob/master/Wiki/Picture/IMG_0023.PNG" align="left" alt="Anton Fuchs" width="160" height="200">
 <br/>
 
 **Anton Fuchs**
@@ -39,7 +39,7 @@ Junior Developer, brings to us new experiences and ideas. Anton will be working 
 <br/>
 
 ***
-<img src="https://github.com/the-c-team/igotacinit380/blob/master/Wiki/Picture/Professional.png" align="left" alt="Jordan Moore" width="160" height="200">
+<img src="https://github.com/the-c-team/igotacinit380/blob/master/Wiki/Picture/Professional.png" align="left" alt="Bill Vang" width="160" height="200">
 <br/>
 
 **Bill Vang**
@@ -53,7 +53,7 @@ Documentation Specialist, brings years of documenting systems throughout his var
 <br/>
 
 ***
-<img src="https://github.com/the-c-team/igotacinit380/blob/master/Wiki/Picture/IMG_0023.PNG" align="left" alt="Jordan Moore" width="160" height="200">
+<img src="https://github.com/the-c-team/igotacinit380/blob/master/Wiki/Picture/IMG_0023.PNG" align="left" alt="Kue Khang" width="160" height="200">
 <br/>
 
 **Kue Khang**
